@@ -115,7 +115,7 @@ def _build_default_library() -> EffectLibrary:
 ## 개발 환경
 
 ```bash
-git clone https://github.com/yourname/tease-typo
+git clone https://github.com/imscow11253/tease-typo
 cd tease-typo
 
 python3 -m venv .venv

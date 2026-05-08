@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "A terminal tool that roasts you for every typo, because 'command not found' is too polite"
 readme = "README.md"
 license = "MIT"
-authors = [{ name = "imscow11253", email = "seaweed3855@naver.com" }]
+authors = [{ name = "imscow11253", email = "imscow11253@users.noreply.github.com" }]
 keywords = ["terminal", "cli", "typo", "shell", "fun"]
 classifiers = [
     "Development Status :: 4 - Beta",
