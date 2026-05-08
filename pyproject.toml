@@ -5,7 +5,22 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "tease-typo"
 version = "1.0.0"
-description = "터미널 오타 발생 시 웃긴 효과로 사용자를 놀리는 CLI 도구"
+description = "A terminal tool that roasts you for every typo, because 'command not found' is too polite"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "imscow11253", email = "seaweed3855@naver.com" }]
+keywords = ["terminal", "cli", "typo", "shell", "fun"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
 requires-python = ">=3.9"
 dependencies = [
     "rich>=13.0",
