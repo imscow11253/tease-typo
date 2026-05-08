@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tease-typo"
+version = "1.0.0"
+description = "터미널 오타 발생 시 웃긴 효과로 사용자를 놀리는 CLI 도구"
+requires-python = ">=3.9"
+dependencies = [
+    "rich>=13.0",
+    "pyfiglet>=1.0",
+    "click>=8.0",
+]
+
+[project.scripts]
+tease-typo = "tease_typo.cli.command_handler:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tease_typo*"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.coverage.run]
+source = ["tease_typo"]
+omit = ["tests/*"]
